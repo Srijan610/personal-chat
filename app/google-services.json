@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "955811424963",
+    "firebase_url": "https://personal-chat-12a10-default-rtdb.firebaseio.com",
+    "project_id": "personal-chat-12a10",
+    "storage_bucket": "personal-chat-12a10.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955811424963:android:3d1692c2deb649f8f95076",
+        "android_client_info": {
+          "package_name": "com.srijan.personalchat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBv-xSJxHS5MXt_pkuupOvlqXj_tQwR-20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
